@@ -1,0 +1,9 @@
+# This project uses only the Python Standard Library
+# (json, os, datetime, pathlib, typing) — no third-party
+# dependencies are required to run it.
+#
+# This file is included for portfolio/professional completeness
+# and to document the virtual environment workflow below.
+#
+# Create and activate a virtual environment, then run:
+#   pip install -r requirements.txt
